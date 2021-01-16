@@ -1,6 +1,6 @@
 # History
 
-2021-01-16 Ver. 2.6.1
+2021-01-17 Ver. 2.6.1
 
   * Modify links
   * Update libraries
