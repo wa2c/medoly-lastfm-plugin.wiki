@@ -1,6 +1,10 @@
 # Medoly Last.fm Plugin
 
-## 概要
+## サイト概要
+
+このWikiは、Androidアプリケーション**Medoly Last.fm Plugin**について説明するサイトです。
+
+## アプリ概要
 
 **Medoly Last.fm Plugin** は、[Medoly](https://play.google.com/store/apps/details?id=com.wa2c.android.medoly) で再生しているメディアの再生情報を [Last.fm](http://www.last.fm/) に送信 ( Scrobble ) するAndroidアプリです。
 
