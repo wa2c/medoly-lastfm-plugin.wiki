@@ -2,6 +2,7 @@
 
 2021-01-17 Ver. 2.6.1
 
+  * Change API Level to 30
   * Change the build assembly to AAB from APK
   * Modify links
   * Update libraries
