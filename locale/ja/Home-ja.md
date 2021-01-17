@@ -35,7 +35,7 @@ Medolyに次の機能を追加します。
 
   * [Google Play](https://play.google.com/store/apps/details?id=com.wa2c.android.medoly.plugin.action.lastfm)
   * [ソースコード (GitHub)](https://github.com/wa2c/medoly-lastfm-plugin)
-  * [APKファイル](http://wa2c.com/android/medoly/apk/)
+  * [APKファイル](https://www.wa2c.com/android/medoly/apk/MedolyLastfmPlugin/)
 
 ## プライバシーポリシー
 
