@@ -1,5 +1,9 @@
 # History
 
+2021-04-30 Ver. 2.6.2
+
+  *  Fix to not show Scrobble failed messages
+
 2021-01-17 Ver. 2.6.1
 
   * Change API Level to 30
