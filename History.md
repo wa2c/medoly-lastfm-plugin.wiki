@@ -1,5 +1,10 @@
 # History
 
+2022-02-27 Ver. 2.7.0
+  * Change API Level to 31
+  * Change background behaviors
+  * Update libraries
+
 2021-04-30 Ver. 2.6.2
 
   *  Fix to not show Scrobble failed messages
